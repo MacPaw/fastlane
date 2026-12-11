@@ -26,7 +26,7 @@ jobs:
     steps:
       - name: Download release tag artifact
         if: ${{ github.event_name == 'workflow_run' }}
-        uses: actions/download-artifact@v8
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{ github.event.workflow_run.id }}
@@ -46,7 +46,7 @@ jobs:
         run: echo "FL_VERSION=${{ github.event.inputs.version }}" >> "$GITHUB_ENV"
 
       - name: Announce release on released pull requests
-        uses: fastlane/github-actions/communicate-on-pull-request-released@latest
+        uses: fastlane/github-actions/communicate-on-pull-request-released@52dd2fec4d387d39806e669e4a12a2aacf7935f7 # latest
         with:
           version: ${{ env.FL_VERSION }}
           repo-token: ${{ secrets.GITHUB_TOKEN }}
