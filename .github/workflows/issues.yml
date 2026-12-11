@@ -12,7 +12,7 @@ jobs:
     name: Remind user about posting their fastlane env
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
       - uses: fastlane/github-actions/fastlane-env-reminder@52dd2fec4d387d39806e669e4a12a2aacf7935f7 # latest
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
