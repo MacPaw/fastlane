@@ -13,6 +13,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: fastlane/github-actions/fastlane-env-reminder@latest
+      - uses: fastlane/github-actions/fastlane-env-reminder@52dd2fec4d387d39806e669e4a12a2aacf7935f7 # latest
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
